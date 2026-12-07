@@ -33,7 +33,7 @@
 
 
 
-<link href="/css/custom.css?1794392819" rel="stylesheet">
+<link href="/css/custom.css?1796614123" rel="stylesheet">
 
 
 
@@ -235,18 +235,64 @@
   <div style="margin-bottom: 2rem;"><h1 id="meet-our-team"><center> Meet Our Team </center></h1>
 </div>
 
-  
-  <h2>Principal Investigators</h2>
-  <div style="display: flex; justify-content: center; gap: 0rem; flex-wrap: wrap; margin: 1rem auto; text-align: center; width: 100%; max-width: 1000px;">
-    <a href="/chong-chen/" style="flex: 1 1 300px; text-align: center;">
-      <img src="/img/Chong.png" alt="Chong-Chen" style="max-width: 100%; border-radius: 8px;">
-      <p class="person-name-link">Chong Chen</p>
-    </a>
-    <a href="/yu-liu/" style="flex: 1 1 300px; text-align: center;">
-      <img src="/img/Yu.png" alt="Yu-Liu" style="max-width: 100%; border-radius: 8px;">
-      <p class="person-name-link">Yu Liu</p>
-    </a>
-  </div>
+
+
+<h2>Principal Investigators</h2>
+<div class="member-row">
+  <a href="/chong-chen/" class="member-card">
+    <img src="/img/Chong.png" alt="Chong Chen">
+    <p class="person-name-link">Chong Chen</p>
+  </a>
+  <a href="/yu-liu/" class="member-card">
+    <img src="/img/Yu.png" alt="Yu Liu">
+    <p class="person-name-link">Yu Liu</p>
+  </a>
+</div>
+
+
+<h2>Co-Principal Investigator</h2>
+<div class="member-row">
+  <a href="/feifei-na/" class="member-card">
+    <img src="/labmember_pic/nff.png" alt="Feifei Na">
+    <p class="person-name-link">Feifei Na</p>
+  </a>
+  <a href="/manli-wang/" class="member-card">
+    <img src="/labmember_pic/wml.png" alt="Manli Wang">
+    <p class="person-name-link">Manli Wang</p>
+  </a>
+</div>
+
+<style>
+.member-row {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  width: 100%;
+  max-width: 1000px;
+  margin: 1rem auto;
+}
+
+.member-card {
+  flex: 1 1 300px;
+  text-align: center;
+  text-decoration: none;
+}
+
+.member-card img {
+  width: 248px;
+  height: 300px;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 8px;
+  display: block;
+  margin: 0 auto;
+}
+
+.member-card p {
+  margin-top: 8px;
+}
+</style>
+
 
   
   <h2 style="margin-top: 4rem;">Postdoctoral Fellow</h2>
@@ -260,26 +306,6 @@
     </div>
     
     <div>
-      <img src="/labmember_pic/posdoc/WBH.jpg" alt="Baohong Wu" onclick="openModal('wbh-modal')">
-      <p>Baohong Wu</p>
-    </div>
-    
-    <div>
-      <img src="/labmember_pic/posdoc/wj.jpg" alt="Wang Jian" onclick="openModal('wj-modal')">
-      <p>Wang Jian</p>
-    </div>
-    
-    <div>
-      <img src="/labmember_pic/posdoc/WK.jpg" alt="Kan Wu" onclick="openModal('wk-modal')">
-      <p>Kan Wu</p>
-    </div>
-    
-    <div>
-      <img src="/labmember_pic/posdoc/wml.jpg" alt="Manli Wang" onclick="openModal('wml-modal')">
-      <p>Manli Wang</p>
-    </div>
-    
-    <div>
       <img src="/labmember_pic/posdoc/wxd.jpg" alt="Xudong Wan" onclick="openModal('wxd-modal')">
       <p>Xudong Wan</p>
     </div>
@@ -290,8 +316,13 @@
     </div>
     
     <div>
-      <img src="/labmember_pic/posdoc/wzw.jpg" alt="Zhongwang Wang" onclick="openModal('wzw-modal')">
-      <p>Zhongwang Wang</p>
+      <img src="/labmember_pic/posdoc/zxq.jpg" alt="Xiaoqian Zhai" onclick="openModal('zxq-modal')">
+      <p>Xiaoqian Zhai</p>
+    </div>
+    
+    <div>
+      <img src="/labmember_pic/phd/zsy.jpg" alt="Shiyu Zhang" onclick="openModal('zsy-modal')">
+      <p>Shiyu Zhang</p>
     </div>
     
     <div>
@@ -302,16 +333,6 @@
     <div>
       <img src="/labmember_pic/posdoc/zjn.JPG" alt="Jianan Zheng" onclick="openModal('zjn-modal')">
       <p>Jianan Zheng</p>
-    </div>
-    
-    <div>
-      <img src="/labmember_pic/posdoc/zq.jpg" alt="Qi Zhang" onclick="openModal('zq-modal')">
-      <p>Qi Zhang</p>
-    </div>
-    
-    <div>
-      <img src="/labmember_pic/posdoc/zxq.jpg" alt="Xiaoqian Zhai" onclick="openModal('zxq-modal')">
-      <p>Xiaoqian Zhai</p>
     </div>
     
   </div>
@@ -340,164 +361,6 @@ Postdoc, Sichuan University
 
         
 
-        
-      </div>
-    </div>
-  
-    <div id="wbh-modal" class="modal">
-      <div class="modal-content">
-        <span class="close" onclick="closeModal('wbh-modal')">&times;</span>
-        <h3>Baohong Wu</h3>
-
-        <p><strong>Education:</strong></p>
-        <div class="multiline">B.S.  ChongQing University of Arts and Science
-M.S.  Sichuan University
-Ph.D. Sichuan University
-</div>
-
-        <p><strong>Research Interest:</strong></p>
-        <div class="multiline">1)	The role and mechanisms of alternative splicing underlying stepwise leukemogenesis
-2)	Characterizing the tipping point of malignant transformation along the tumor progression trajectory
-3)	Elucidating the mechanisms of cell-cell interactions in tumor immune evasion
-</div>
-
-        
-
-        
-        <p><strong>Publications:</strong></p>
-        <div class="multiline">1). Wu B#, Chen X#, Pan X# et al. Single-cell transcriptome analyses reveal critical roles of RNA splicing during leukemia progression. PLOS Biology. 2023
-2). Hang XH#, Zhao L#, Wu B# et al.BCL-2 isoform β promotes angiogenesis by TRiC-mediated upregulation of VEGF-A in lymphoma. Oncogene. 2022、
-3). Wu B et al. Epigenetic drug library screening identified an LSD1 inhibitor to target UTX-deficient cells for differentiation therapy. Signal Transduction and Targeted Therapy. 2019 
-</div>
-        
-
-        
-        <p><strong>Fundings:</strong></p>
-        <div class="multiline">1). the National Natural Science Foundation of China
-2). the Natural Science Foundation of Sichuan Province of China
-3). the China Postdoctoral Science Foundation
-4). the China Postdoctoral Science Foundation
-5). the Post-Doctor Research Project of Sichuan University
-</div>
-        
-
-        
-          <p><strong>Reward:</strong></p>
-          <div class="multiline">1). National scholarship (2018)
-2). Outstanding PhD graduates of Sichuan University (2022)
-</div>
-        
-      </div>
-    </div>
-  
-    <div id="wj-modal" class="modal">
-      <div class="modal-content">
-        <span class="close" onclick="closeModal('wj-modal')">&times;</span>
-        <h3>Wang Jian</h3>
-
-        <p><strong>Education:</strong></p>
-        <div class="multiline">B.S.  Chengdu University of Technology
-M.S.  Sichuan University
-Ph.D. West China Hospital, Sichuan University
-</div>
-
-        <p><strong>Research Interest:</strong></p>
-        <div class="multiline">Esophageal carcinoma primary orthotopic animal model; Spatial molecular pathology; Spatial transcriptome sequencing.</div>
-
-        
-
-        
-        <p><strong>Publications:</strong></p>
-        <div class="multiline">1.	A platform of functional studies of ESCCassociated gene mutations identifies the roles of TGFBR2 in ESCC progression and metastasis, Cell Reports, 2024, 43(11)
-2.	Identifying a confused cell identity for esophageal squamous cell carcinoma, Signal Transduction and Targeted Therapy, 2022, 7(5): 1692-1702
-3.	Primary and Orthotopic Murine Models of Nasopharyngeal Carcinoma Reveal Molecular Mechanisms Underlying its Malignant Progression, Advanced Science, 2024, Adv. Sci. 2024(2403161)
-</div>
-        
-
-        
-
-        
-      </div>
-    </div>
-  
-    <div id="wk-modal" class="modal">
-      <div class="modal-content">
-        <span class="close" onclick="closeModal('wk-modal')">&times;</span>
-        <h3>Kan Wu</h3>
-
-        <p><strong>Education:</strong></p>
-        <div class="multiline">Bachelor of Medicine: Lanzhou University (Clinical Medicine)
-M.M & M.D: Sichuan University (Surgery, Urology)
-</div>
-
-        <p><strong>Research Interest:</strong></p>
-        <div class="multiline">Basic and clinical studies in urological tumors, focusing on molecular mechanisms, therapeutic strategies, and clinical outcomes.</div>
-
-        
-
-        
-        <p><strong>Publications:</strong></p>
-        <div class="multiline">1.   Wang M*, Chen X*, Tan P*，et al., Acquired semi-squamatization during chemo treatment suggests a differentiation therapy for bladder cancer. Cancer Cell, 2022
-2.	 Discovery of a glucocorticoid receptor (GR) activity signature correlates with immune cell infiltration in adrenocortical carcinoma. Journal for ImmunoTherapy of Cancer. 2023. 
-2.	 Clinicopathologic characteristics and outcomes of prostate cancer incidentally discovered at the time of radical cystoprostatectomy: a population-based cohort study. Int J Surg.
-3.	 Benefit of Postoperative Radiotherapy for Patients With Nonmetastatic Adrenocortical Carcinoma: A Population-Based Analysis. Journal of the National Comprehensive Cancer Network. 
-</div>
-        
-
-        
-        <p><strong>Fundings:</strong></p>
-        <div class="multiline">1. National Natural Science Foundation of China
-2. National-funded Postdoctoral Researcher Program (Category C)
-3. Sichuan Provincial Natural Science Foundation
-3. China Postdoctoral Science Foundation
-5. Postdoctor Research Fund of West China Hospital, Sichuan University
-</div>
-        
-
-        
-      </div>
-    </div>
-  
-    <div id="wml-modal" class="modal">
-      <div class="modal-content">
-        <span class="close" onclick="closeModal('wml-modal')">&times;</span>
-        <h3>Manli Wang</h3>
-
-        <p><strong>Education:</strong></p>
-        <div class="multiline">BS, Southwest jiaotong University
-PhD, Sichuan University
-</div>
-
-        <p><strong>Research Interest:</strong></p>
-        <div class="multiline">1. Precise cancer mouse model establishment: use organoid culture and gene editing techniques to construct primary, orthotopic mouse tumor models.
-2. Based on tumor organoid and mouse models, explore the molecular mechanisms of tumor initiation, development, metastasis, and drug resistance, and develop  therapeutic targets and drugs.
-</div>
-
-        
-
-        
-        <p><strong>Publications:</strong></p>
-        <div class="multiline">1. Wang M*, Chen X*, Tan P*，et al., Acquired semi-squamatization during chemo treatment suggests a differentiation therapy for bladder cancer. Cancer Cell, 2022
-2. TAN P*, Wang M*, ZHONG A, et al. SRT1720 inhibits the growth of bladder cancer in organoids and murine models through the SIRT1-HIF axis. Oncogene, 2021
-3. Zhai X*, Wang M*, Zhang Q*, Li D*, et al. Identifying the intergenic ALK fusion LOC388942-ALK as a driver of non-small cell lung cancer. MedComm, 2025. 
-4. Na F*, Pan X*, Chen J*, Chen X*, Wang M, et al., A Coherent Histone and DNA Hypomethylation Reprogramming Drives Small Cell Lung Cancer Metastasis. Nature Cancer, 2022
-5. Wang X, Zhou R, Xiong Y, Zhou L, Yan X, Wang M, et al. Sequential fate-switches in stem-like cells drive the tumorigenic trajectory from human neural stem cells to malignant glioma.  Cell Research, 2021. 
-6. Lu Z, Zhong A, Liu H, Zhang M, Chen X, Pan X, Wang M, et al. Dissecting the genetic and microenvironmental factors of gastric tumorigenesis in mice. Cell Reports. 2022. 
-7. Pan X, Wang J, Guo L, Na F, Du J, Chen X, Zhong A, Zhao L, Zhang L, Zhang M, Wan X, Wang M, et al. Identifying a confused cell identity for esophageal squamous cell carcinoma. Signal Transduct Target Ther.
-</div>
-        
-
-        
-        <p><strong>Fundings:</strong></p>
-        <div class="multiline">1. National Natural Science Foundation of China 2. Sichuan Science and Technology Program 3. Post-Doctor Research Project, West China Hospital, Sichuan University 4. Sichuan University Postdoctoral Interdisciplinary Innovation Fund</div>
-        
-
-        
-          <p><strong>Reward:</strong></p>
-          <div class="multiline">1.First Prize of the 2023 Sichuan-Chongqing Science and Technology Academic Conference, December 2023
-2.Second Prize for Youth Innovation at the Bangchui Island Tumor Forum, March 2023, 
-3. Outstanding Doctoral Graduate of Sichuan University, June 2022
-</div>
         
       </div>
     </div>
@@ -558,27 +421,51 @@ WESTVAC Innovation Scholarship
       </div>
     </div>
   
-    <div id="wzw-modal" class="modal">
+    <div id="zxq-modal" class="modal">
       <div class="modal-content">
-        <span class="close" onclick="closeModal('wzw-modal')">&times;</span>
-        <h3>Zhongwang Wang</h3>
+        <span class="close" onclick="closeModal('zxq-modal')">&times;</span>
+        <h3>Xiaoqian Zhai</h3>
 
         <p><strong>Education:</strong></p>
-        <div class="multiline">MBBS, Southeast University
-MMSc, Sichuan University
-MD, Sichuan University
+        <div class="multiline">BS, Shaanxi University of Chinese Medicine
+MD, Sichuan university
+PhD, Sichuan University
 </div>
 
         <p><strong>Research Interest:</strong></p>
-        <div class="multiline">Investigating the pathogenesis and novel therapeutic strategies for hematologic malignancies.
+        <div class="multiline">Zhai focuses on resistance to immunotherapy and targeted therapies in lung cancer
 </div>
 
         
 
         
         <p><strong>Publications:</strong></p>
-        <div class="multiline">DNMT3AR882H accelerates angioimmunoblastic T-cell lymphoma in mice. oncogene.2023
+        <div class="multiline">• Identified and demonstrated the oncogenic potential of the intergenic fusion LOC388942-ALK in lung cancer, suggesting that FOS inhibitors may offer therapeutic benefits for such cases. 
+• Medcomm, 2025. J Hematol Oncol, 2025.
 </div>
+        
+
+        
+
+        
+      </div>
+    </div>
+  
+    <div id="zsy-modal" class="modal">
+      <div class="modal-content">
+        <span class="close" onclick="closeModal('zsy-modal')">&times;</span>
+        <h3>Shiyu Zhang</h3>
+
+        <p><strong>Education:</strong></p>
+        <div class="multiline">West China School of Medicine, Sichuan University, Clinical Medicine (Five-year program), Bachelor of medicine
+</div>
+
+        <p><strong>Research Interest:</strong></p>
+        <div class="multiline">Urological cancer preclinical models (PDX, organoids and primary, orthotopic, driver-defined mouse models); The role of epigenetic reprogramming in urothelial tumours initiation and progression; novel therapeutic targets discovery, identification and translational validation.
+</div>
+
+        
+
         
 
         
@@ -662,76 +549,6 @@ PhD, Sichuan University
       </div>
     </div>
   
-    <div id="zq-modal" class="modal">
-      <div class="modal-content">
-        <span class="close" onclick="closeModal('zq-modal')">&times;</span>
-        <h3>Qi Zhang</h3>
-
-        <p><strong>Education:</strong></p>
-        <div class="multiline">BS, Southwest Jiaotong University 
-MS/PhD, National Key Laboratory of Biotherapy, Sichuan University
-Assistant Researcher/Postdoctoral Fellow (2022.7–present), supervised by Prof. Liu Yu
-</div>
-
-        <p><strong>Research Interest:</strong></p>
-        <div class="multiline">Investigating the functional roles of chromosomal abnormalities in the pathogenesis and progression of leukemia.
-</div>
-
-        
-
-        
-        <p><strong>Publications:</strong></p>
-        <div class="multiline">First-author publications: Blood, JCI Insight
-Co-authored publications: Cancer Discovery, Cancer Cell, Cell Reports
-</div>
-        
-
-        
-        <p><strong>Fundings:</strong></p>
-        <div class="multiline">- National Natural Science Foundation of China
-- China Postdoctoral Science Foundation 
-</div>
-        
-
-        
-          <p><strong>Reward:</strong></p>
-          <div class="multiline">National Funded Postdoctoral Researcher Program (Grade B, 2023) 
-</div>
-        
-      </div>
-    </div>
-  
-    <div id="zxq-modal" class="modal">
-      <div class="modal-content">
-        <span class="close" onclick="closeModal('zxq-modal')">&times;</span>
-        <h3>Xiaoqian Zhai</h3>
-
-        <p><strong>Education:</strong></p>
-        <div class="multiline">BS, Shaanxi University of Chinese Medicine
-MD, Sichuan university
-PhD, Sichuan University
-</div>
-
-        <p><strong>Research Interest:</strong></p>
-        <div class="multiline">Zhai focuses on resistance to immunotherapy and targeted therapies in lung cancer
-</div>
-
-        
-
-        
-        <p><strong>Publications:</strong></p>
-        <div class="multiline">• Identified and demonstrated the oncogenic potential of the intergenic fusion LOC388942-ALK in lung cancer, suggesting that FOS inhibitors may offer therapeutic benefits for such cases. 
-• Medcomm, 2025. J Hematol Oncol, 2025.
- 
- </div>
-        
-
-        
-
-        
-      </div>
-    </div>
-  
 
     
   <h2 style="margin-top: 4rem;">PhD Student</h2>
@@ -740,18 +557,23 @@ PhD, Sichuan University
   <div class="member-grid">
     
     <div>
-      <img src="/labmember_pic/phd/dsq.jpg" alt="Siqi Dai" onclick="openModal('dsq-modal')">
-      <p>Siqi Dai</p>
-   </div>
-   
-    <div>
-      <img src="/labmember_pic/phd/dxt.JPG" alt="Xintong Deng" onclick="openModal('dxt-modal')">
-      <p>Xintong Deng</p>
+      <img src="/labmember_pic/master/cgx.jpg" alt="Guixin Cheng" onclick="openModal('cgx-modal')">
+      <p>Guixin Cheng</p>
    </div>
    
     <div>
       <img src="/labmember_pic/phd/jhy.jpg" alt="Hanyu Jiang" onclick="openModal('jhy-modal')">
       <p>Hanyu Jiang</p>
+   </div>
+   
+    <div>
+      <img src="/labmember_pic/master/ldl.jpg" alt="Donglin Li" onclick="openModal('dl-modal')">
+      <p>Donglin Li</p>
+   </div>
+   
+    <div>
+      <img src="/labmember_pic/master/ljx.jpg" alt="Jiaxin Li" onclick="openModal('ljx-modal')">
+      <p>Jiaxin Li</p>
    </div>
    
     <div>
@@ -780,18 +602,8 @@ PhD, Sichuan University
    </div>
    
     <div>
-      <img src="/labmember_pic/phd/wyj.JPG" alt="Yuanjun Wu" onclick="openModal('wyj-modal')">
-      <p>Yuanjun Wu</p>
-   </div>
-   
-    <div>
       <img src="/labmember_pic/phd/wyy.jpg" alt="Yuying Wang" onclick="openModal('wyy2-modal')">
       <p>Yuying Wang</p>
-   </div>
-   
-    <div>
-      <img src="/labmember_pic/phd/yy.JPG" alt="Yang Yang" onclick="openModal('yy-modal')">
-      <p>Yang Yang</p>
    </div>
    
     <div>
@@ -805,61 +617,32 @@ PhD, Sichuan University
    </div>
    
     <div>
-      <img src="/labmember_pic/phd/zlx.jpg" alt="Lanxin Zhang" onclick="openModal('zlx-modal')">
-      <p>Lanxin Zhang</p>
-   </div>
-   
-    <div>
-      <img src="/labmember_pic/phd/zsy.jpg" alt="Shiyu Zhang" onclick="openModal('zsy-modal')">
-      <p>Shiyu Zhang</p>
+      <img src="/labmember_pic/master/wym.JPG" alt="Yanmou Wu" onclick="openModal('wym-modal')">
+      <p>Yanmou Wu</p>
    </div>
    
   </div>
 
   
-  <div id="dsq-modal" class="modal">
+  <div id="cgx-modal" class="modal">
     <div class="modal-content">
-      <span class="close" onclick="closeModal('dsq-modal')">&times;</span>
-      <h3>Siqi Dai</h3>
+      <span class="close" onclick="closeModal('cgx-modal')">&times;</span>
+      <h3>Guixin Cheng</h3>
 
       <p><strong>Education:</strong></p>
-      <div class="multiline">BS, Sichuan Agricultural University
+      <div class="multiline">BS, Sichuan Agriculature university
 </div>
 
       <p><strong>Research Interest:</strong></p>
-      <div class="multiline">Precision treatment of endometrial cancer
-Exploration of Chemotherapy Resistance Mechanism in Small Cell Lung Cancer
+      <div class="multiline">Exploration of the Pathogenesis and Drug Treatment Mechanisms of Lymphoma
 </div>
 
       
 
       
       <p><strong>Publications:</strong></p>
-      <div class="multiline">A New Type of Endometrial Cancer Models in Mice Revealing the Functional Roles of Genetic Drivers and Exploring their Susceptibilities.Advanced Science.2023
+      <div class="multiline">Optimization of ultrasound-assisted enzymatic extraction, chemical constituents, biological activities, and stability of Camellia oleifera fruit shell brown pigments. LWT-Food Science and Technology. 2024
 </div>
-      
-
-     
-
-      
-    </div>
-  </div>
-  
-  <div id="dxt-modal" class="modal">
-    <div class="modal-content">
-      <span class="close" onclick="closeModal('dxt-modal')">&times;</span>
-      <h3>Xintong Deng</h3>
-
-      <p><strong>Education:</strong></p>
-      <div class="multiline">BS, Sichuan University.
-</div>
-
-      <p><strong>Research Interest:</strong></p>
-      <div class="multiline">Molecular pathogenesis of hematologic malignancies.
-</div>
-
-      
-
       
 
      
@@ -879,6 +662,57 @@ Exploration of Chemotherapy Resistance Mechanism in Small Cell Lung Cancer
 
       <p><strong>Research Interest:</strong></p>
       <div class="multiline">Molecular pathogenesis of hematologic malignancies.
+</div>
+
+      
+
+      
+
+     
+
+      
+    </div>
+  </div>
+  
+  <div id="dl-modal" class="modal">
+    <div class="modal-content">
+      <span class="close" onclick="closeModal('dl-modal')">&times;</span>
+      <h3>Donglin Li</h3>
+
+      <p><strong>Education:</strong></p>
+      <div class="multiline">BS, Sichuan University
+</div>
+
+      <p><strong>Research Interest:</strong></p>
+      <div class="multiline">Bioinformation
+</div>
+
+      
+
+      
+      <p><strong>Publications:</strong></p>
+      <div class="multiline">Identifying the Intergenic ALK Fusion LOC388942-ALK as a Driver of Non-Small Cell Lung Cancer. MedComm. 2025.
+</div>
+      
+
+     
+
+      
+    </div>
+  </div>
+  
+  <div id="ljx-modal" class="modal">
+    <div class="modal-content">
+      <span class="close" onclick="closeModal('ljx-modal')">&times;</span>
+      <h3>Jiaxin Li</h3>
+
+      <p><strong>Education:</strong></p>
+      <div class="multiline">BS, SiChuan Agricultural University
+</div>
+
+      <p><strong>Research Interest:</strong></p>
+      <div class="multiline">Stomach cancer
+lung cancer
 </div>
 
       
@@ -1030,33 +864,6 @@ cancer epigenetic regulation.
     </div>
   </div>
   
-  <div id="wyj-modal" class="modal">
-    <div class="modal-content">
-      <span class="close" onclick="closeModal('wyj-modal')">&times;</span>
-      <h3>Yuanjun Wu</h3>
-
-      <p><strong>Education:</strong></p>
-      <div class="multiline">BS, Xi'an Jiaotong University
-</div>
-
-      <p><strong>Research Interest:</strong></p>
-      <div class="multiline">Lung cancer radiotherapy and immunotherapy.
-</div>
-
-      
-
-      
-
-     
-
-      
-      <p><strong>Reward:</strong></p>
-      <div class="multiline">Abbott Nutrition Scholarship (2023)
-</div>
-      
-    </div>
-  </div>
-  
   <div id="wyy2-modal" class="modal">
     <div class="modal-content">
       <span class="close" onclick="closeModal('wyy2-modal')">&times;</span>
@@ -1085,38 +892,6 @@ immune therapy resistance in non-small cell lung cancer
       
       <p><strong>Reward:</strong></p>
       <div class="multiline">First-Class Scholarship of Sichuan University
-</div>
-      
-    </div>
-  </div>
-  
-  <div id="yy-modal" class="modal">
-    <div class="modal-content">
-      <span class="close" onclick="closeModal('yy-modal')">&times;</span>
-      <h3>Yang Yang</h3>
-
-      <p><strong>Education:</strong></p>
-      <div class="multiline">BS, Lanzhou University
-MS, West China hospital of Sichuan University 
-</div>
-
-      <p><strong>Research Interest:</strong></p>
-      <div class="multiline">Digestive cancer
-</div>
-
-      
-
-      
-      <p><strong>Publications:</strong></p>
-      <div class="multiline">Protein tyrosine kinase inhibitor resistance in malignant tumors: molecular mechanisms and future perspective. Signal Transduct Target Ther. (2022)
-</div>
-      
-
-     
-
-      
-      <p><strong>Reward:</strong></p>
-      <div class="multiline">National scholarship.
 </div>
       
     </div>
@@ -1173,52 +948,35 @@ Second-class Scholarship
     </div>
   </div>
   
-  <div id="zlx-modal" class="modal">
+  <div id="wym-modal" class="modal">
     <div class="modal-content">
-      <span class="close" onclick="closeModal('zlx-modal')">&times;</span>
-      <h3>Lanxin Zhang</h3>
+      <span class="close" onclick="closeModal('wym-modal')">&times;</span>
+      <h3>Yanmou Wu</h3>
 
       <p><strong>Education:</strong></p>
-      <div class="multiline">BS, Sichuan Agricultural University
+      <div class="multiline">BS, Sichuan University (undergraduate)
 </div>
 
       <p><strong>Research Interest:</strong></p>
-      <div class="multiline">Research on the Tumorigenesis Mechanism of Hematological Tumors
+      <div class="multiline">lung cancer tumorigenesis
+the mechanism of lung cancer chemoresistant and metastasis and exploring potential therapy
 </div>
 
       
 
+      
+      <p><strong>Publications:</strong></p>
+      <div class="multiline">Identifying the Intergenic ALK Fusion LOC388942-ALK as a Driver of Non–Small Cell Lung Cancer，Medcomm，2025（Accepted）
+New Era in the Treatment of SCLC: Comprehensive Analysis from Drug Resistance to the Clinic，Journal of Hematology & Oncology
+</div>
       
 
      
 
       
       <p><strong>Reward:</strong></p>
-      <div class="multiline">Chen Yuxin First-Class Scholarship for Outstanding Students
+      <div class="multiline">Sichuan University Comprehensive Third Prize Scholarship
 </div>
-      
-    </div>
-  </div>
-  
-  <div id="zsy-modal" class="modal">
-    <div class="modal-content">
-      <span class="close" onclick="closeModal('zsy-modal')">&times;</span>
-      <h3>Shiyu Zhang</h3>
-
-      <p><strong>Education:</strong></p>
-      <div class="multiline">West China School of Medicine, Sichuan University, Clinical Medicine (Five-year program), Bachelor of medicine
-</div>
-
-      <p><strong>Research Interest:</strong></p>
-      <div class="multiline">Urological cancer preclinical models (PDX, organoids and primary, orthotopic, driver-defined mouse models); The role of epigenetic reprogramming in urothelial tumours initiation and progression; novel therapeutic targets discovery, identification and translational validation.
-</div>
-
-      
-
-      
-
-     
-
       
     </div>
   </div>
@@ -1236,11 +994,6 @@ Second-class Scholarship
       </div>
       
       <div>
-        <img src="/labmember_pic/master/cgx.jpg" alt="Guixin Cheng" onclick="openModal('cgx-modal')">
-        <p>Guixin Cheng</p>
-      </div>
-      
-      <div>
         <img src="/labmember_pic/master/hhh.JPG" alt="HuiHui Hu" onclick="openModal('hhh-modal')">
         <p>HuiHui Hu</p>
       </div>
@@ -1251,38 +1004,58 @@ Second-class Scholarship
       </div>
       
       <div>
-        <img src="/labmember_pic/master/ldl.jpg" alt="Donglin Li" onclick="openModal('dl-modal')">
-        <p>Donglin Li</p>
-      </div>
-      
-      <div>
         <img src="/labmember_pic/master/lhl.jpg" alt="Huiling Luo" onclick="openModal('lhl-modal')">
         <p>Huiling Luo</p>
       </div>
       
       <div>
-        <img src="/labmember_pic/master/ljx.jpg" alt="Jiaxin Li" onclick="openModal('ljx-modal')">
-        <p>Jiaxin Li</p>
-      </div>
-      
-      <div>
-        <img src="/labmember_pic/master/lyx.jpg" alt="Yanxin Li" onclick="openModal('lyx-modal')">
-        <p>Yanxin Li</p>
-      </div>
-      
-      <div>
-        <img src="/labmember_pic/master/wym.JPG" alt="Yanmou Wu" onclick="openModal('wym-modal')">
-        <p>Yanmou Wu</p>
-      </div>
-      
-      <div>
-        <img src="/labmember_pic/master/zsh.jpg" alt="Shuhao Zhou" onclick="openModal('zsh-modal')">
-        <p>Shuhao Zhou</p>
-      </div>
-      
-      <div>
         <img src="/labmember_pic/master/zwy.jpg" alt="Wanyue Zhou" onclick="openModal('zwy-modal')">
         <p>Wanyue Zhou</p>
+      </div>
+      
+      <div>
+        <img src="/labmember_pic/master/zzk.png" alt="Zhengkun Zhang" onclick="openModal('zzk-modal')">
+        <p>Zhengkun Zhang</p>
+      </div>
+      
+      <div>
+        <img src="/labmember_pic/master/lx.jpg" alt="Xu Liu" onclick="openModal('lx-modal')">
+        <p>Xu Liu</p>
+      </div>
+      
+      <div>
+        <img src="/labmember_pic/master/xy.jpg" alt="Yuan Xiao" onclick="openModal('xy-modal')">
+        <p>Yuan Xiao</p>
+      </div>
+      
+      <div>
+        <img src="/labmember_pic/master/zyl.jpg" alt="Yilu Zhang" onclick="openModal('zyl-modal')">
+        <p>Yilu Zhang</p>
+      </div>
+      
+      <div>
+        <img src="/labmember_pic/master/lh.jpg" alt="Hong Li" onclick="openModal('lh-modal')">
+        <p>Hong Li</p>
+      </div>
+      
+      <div>
+        <img src="/labmember_pic/master/lsy.jpg" alt="Siyu Liu" onclick="openModal('lsy-modal')">
+        <p>Siyu Liu</p>
+      </div>
+      
+      <div>
+        <img src="/labmember_pic/master/wsq.jpg" alt="Shuqing Wang" onclick="openModal('wsq-modal')">
+        <p>Shuqing Wang</p>
+      </div>
+      
+      <div>
+        <img src="/labmember_pic/master/ljy.jpg" alt="Jiayao Li" onclick="openModal('ljy-modal')">
+        <p>Jiayao Li</p>
+      </div>
+      
+      <div>
+        <img src="/labmember_pic/master/bzy.jpg" alt="Zhiyu Bai" onclick="openModal('bzy-modal')">
+        <p>Zhiyu Bai</p>
       </div>
       
     </div>
@@ -1302,33 +1075,6 @@ Second-class Scholarship
     
         
     
-        
-    
-        
-    
-        
-      </div>
-    </div>
-    
-    <div id="cgx-modal" class="modal">
-      <div class="modal-content">
-        <span class="close" onclick="closeModal('cgx-modal')">&times;</span>
-        <h3>Guixin Cheng</h3>
-    
-        <p><strong>Education:</strong></p>
-        <div class="multiline">BS, Sichuan Agriculature university
-</div>
-    
-        <p><strong>Research Interest:</strong></p>
-        <div class="multiline">Exploration of the Pathogenesis and Drug Treatment Mechanisms of Lymphoma
-</div>
-    
-        
-    
-        
-        <p><strong>Publications:</strong></p>
-        <div class="multiline">Optimization of ultrasound-assisted enzymatic extraction, chemical constituents, biological activities, and stability of Camellia oleifera fruit shell brown pigments. LWT-Food Science and Technology. 2024
-</div>
         
     
         
@@ -1383,33 +1129,6 @@ Second-class Scholarship
       </div>
     </div>
     
-    <div id="dl-modal" class="modal">
-      <div class="modal-content">
-        <span class="close" onclick="closeModal('dl-modal')">&times;</span>
-        <h3>Donglin Li</h3>
-    
-        <p><strong>Education:</strong></p>
-        <div class="multiline">BS, Sichuan University
-</div>
-    
-        <p><strong>Research Interest:</strong></p>
-        <div class="multiline">Bioinformation
-</div>
-    
-        
-    
-        
-        <p><strong>Publications:</strong></p>
-        <div class="multiline">Identifying the Intergenic ALK Fusion LOC388942-ALK as a Driver of Non-Small Cell Lung Cancer. MedComm. 2025.
-</div>
-        
-    
-        
-    
-        
-      </div>
-    </div>
-    
     <div id="lhl-modal" class="modal">
       <div class="modal-content">
         <span class="close" onclick="closeModal('lhl-modal')">&times;</span>
@@ -1421,113 +1140,6 @@ Second-class Scholarship
     
         <p><strong>Research Interest:</strong></p>
         <div class="multiline">Using gene editing technology to perform large-scale deletion of chromosomal fragments, and investigating the synergistic effect of deletion gene groups in tumorigenesis.
-</div>
-    
-        
-    
-        
-    
-        
-    
-        
-      </div>
-    </div>
-    
-    <div id="ljx-modal" class="modal">
-      <div class="modal-content">
-        <span class="close" onclick="closeModal('ljx-modal')">&times;</span>
-        <h3>Jiaxin Li</h3>
-    
-        <p><strong>Education:</strong></p>
-        <div class="multiline">BS, SiChuan Agricultural University
-</div>
-    
-        <p><strong>Research Interest:</strong></p>
-        <div class="multiline">Stomach cancer
-lung cancer
-</div>
-    
-        
-    
-        
-    
-        
-    
-        
-      </div>
-    </div>
-    
-    <div id="lyx-modal" class="modal">
-      <div class="modal-content">
-        <span class="close" onclick="closeModal('lyx-modal')">&times;</span>
-        <h3>Yanxin Li</h3>
-    
-        <p><strong>Education:</strong></p>
-        <div class="multiline">BS, Yanbian University
-</div>
-    
-        <p><strong>Research Interest:</strong></p>
-        <div class="multiline">The Molecular Mechanisms of Hematologic Malignancy Onset and Progression, and Targeted Therapy.
-</div>
-    
-        
-    
-        
-    
-        
-    
-        
-        <p><strong>Reward:</strong></p>
-        <div class="multiline">Sichuan University Graduate Scholarship
-</div>
-        
-      </div>
-    </div>
-    
-    <div id="wym-modal" class="modal">
-      <div class="modal-content">
-        <span class="close" onclick="closeModal('wym-modal')">&times;</span>
-        <h3>Yanmou Wu</h3>
-    
-        <p><strong>Education:</strong></p>
-        <div class="multiline">BS, Sichuan University (undergraduate)
-</div>
-    
-        <p><strong>Research Interest:</strong></p>
-        <div class="multiline">lung cancer tumorigenesis
-the mechanism of lung cancer chemoresistant and metastasis and exploring potential therapy
-</div>
-    
-        
-    
-        
-        <p><strong>Publications:</strong></p>
-        <div class="multiline">Identifying the Intergenic ALK Fusion LOC388942-ALK as a Driver of Non–Small Cell Lung Cancer，Medcomm，2025（Accepted）
-New Era in the Treatment of SCLC: Comprehensive Analysis from Drug Resistance to the Clinic，Journal of Hematology & Oncology
-</div>
-        
-    
-        
-    
-        
-        <p><strong>Reward:</strong></p>
-        <div class="multiline">Sichuan University Comprehensive Third Prize Scholarship
-</div>
-        
-      </div>
-    </div>
-    
-    <div id="zsh-modal" class="modal">
-      <div class="modal-content">
-        <span class="close" onclick="closeModal('zsh-modal')">&times;</span>
-        <h3>Shuhao Zhou</h3>
-    
-        <p><strong>Education:</strong></p>
-        <div class="multiline">BS, Sichuan university
-</div>
-    
-        <p><strong>Research Interest:</strong></p>
-        <div class="multiline">bioinformation work in tumor and other disease.
 </div>
     
         
@@ -1563,256 +1175,24 @@ New Era in the Treatment of SCLC: Comprehensive Analysis from Drug Resistance to
       </div>
     </div>
     
-
-  
-  <h2 style="margin-top: 4rem;">Laboratory Assistants</h2>
-  <div class="member-grid">
-    
-    <div>
-      <img src="/labmember_pic/dzl.png" alt="Ziling Dong" onclick="openModal('dzl-modal')">
-      <p>Ziling Dong</p>
-    </div>
-    
-    <div>
-      <img src="/img/cpl2.jpg" alt="Pengli Chen" onclick="openModal('cpl-modal')">
-      <p>Pengli Chen</p>
-    </div>
-    
-  </div>
-  
-    <div id="dzl-modal" class="modal">
+    <div id="zzk-modal" class="modal">
       <div class="modal-content">
-        <span class="close" onclick="closeModal('dzl-modal')">&times;</span>
-        <h3>Ziling Dong</h3>
-
-        <p><strong>Education:</strong></p>
-        <div class="multiline">MS</div>
-
-        <p><strong>Jobs:</strong></p>
-        <div class="multiline">Research Assistant</div>
-
-      </div>
-    </div>
-  
-    <div id="cpl-modal" class="modal">
-      <div class="modal-content">
-        <span class="close" onclick="closeModal('cpl-modal')">&times;</span>
-        <h3>Pengli Chen</h3>
-
-        <p><strong>Education:</strong></p>
-        <div class="multiline">MS, Zhengzhou University</div>
-
-        <p><strong>Jobs:</strong></p>
-        <div class="multiline">Genetic Mouse Breeding and Financial Reimbursement.</div>
-
-      </div>
-    </div>
-  
-
-
-    
-    <h2 style="margin-top: 4rem;">Alumni</h2>
-    <p style="text-align: center; font-size: 1.8rem;">Click on a member to learn more.</p>
-    
-    <div class="member-grid">
-      
-      <div>
-        <img src="/img/dxf.jpg" alt="Xiaofeng Deng" onclick="openModal('dxf-modal')">
-        <p>Xiaofeng Deng</p>
-      </div>
-      
-      <div>
-        <img src="/img/zms.jpg" alt="Mengsha Zhang" onclick="openModal('zms-modal')">
-        <p>Mengsha Zhang</p>
-      </div>
-      
-      <div>
-        <img src="/img/cm.jpg" alt="Mei Chen" onclick="openModal('cm-modal')">
-        <p>Mei Chen</p>
-      </div>
-      
-      <div>
-        <img src="/img/cpl.jpg" alt="Pengliang Chi" onclick="openModal('cpl11-modal')">
-        <p>Pengliang Chi</p>
-      </div>
-      
-      <div>
-        <img src="/img/glj.jpg" alt="Linjie Guo" onclick="openModal('glj-modal')">
-        <p>Linjie Guo</p>
-      </div>
-      
-      <div>
-        <img src="/img/hxh.jpg" alt="Xiaohang Hang" onclick="openModal('hxh-modal')">
-        <p>Xiaohang Hang</p>
-      </div>
-      
-      <div>
-        <img src="/img/hq.jpg" alt="Xi Huang" onclick="openModal('hq-modal')">
-        <p>Xi Huang</p>
-      </div>
-      
-      <div>
-        <img src="/img/ld.jpg" alt="Dan Liao" onclick="openModal('ld-modal')">
-        <p>Dan Liao</p>
-      </div>
-      
-      <div>
-        <img src="/img/lsj.jpg" alt="Shujun Li" onclick="openModal('lsj-modal')">
-        <p>Shujun Li</p>
-      </div>
-      
-      <div>
-        <img src="/img/lc.jpg" alt="Chao Liu" onclick="openModal('lc-modal')">
-        <p>Chao Liu</p>
-      </div>
-      
-      <div>
-        <img src="/img/ll.jpg" alt="Li Liu" onclick="openModal('ll-modal')">
-        <p>Li Liu</p>
-      </div>
-      
-      <div>
-        <img src="/img/ll2.jpg" alt="Lin Luo" onclick="openModal('ll2-modal')">
-        <p>Lin Luo</p>
-      </div>
-      
-      <div>
-        <img src="/img/lzh.jpg" alt="Zhenghao Lu" onclick="openModal('lzh-modal')">
-        <p>Zhenghao Lu</p>
-      </div>
-      
-      <div>
-        <img src="/img/ll3.jpg" alt="Lei Lv" onclick="openModal('ll3-modal')">
-        <p>Lei Lv</p>
-      </div>
-      
-      <div>
-        <img src="/img/nff.jpg" alt="Feifei Na" onclick="openModal('nff-modal')">
-        <p>Feifei Na</p>
-      </div>
-      
-      <div>
-        <img src="/img/skd.jpg" alt="Kaidou Shi" onclick="openModal('skd-modal')">
-        <p>Kaidou Shi</p>
-      </div>
-      
-      <div>
-        <img src="/img/xzm.jpg" alt="Zhengmin Xu" onclick="openModal('xzm-modal')">
-        <p>Zhengmin Xu</p>
-      </div>
-      
-      <div>
-        <img src="/img/yy.jpg" alt="Yi Yang" onclick="openModal('yy111-modal')">
-        <p>Yi Yang</p>
-      </div>
-      
-      <div>
-        <img src="/img/zl2.jpg" alt="Lei Zhao" onclick="openModal('zl2-modal')">
-        <p>Lei Zhao</p>
-      </div>
-      
-      <div>
-        <img src="/img/cjy.jpg" alt="Jingyao Chen" onclick="openModal('cjy-modal')">
-        <p>Jingyao Chen</p>
-      </div>
-      
-      <div>
-        <img src="/img/cxl.jpg" alt="Xuelan Chen" onclick="openModal('cxl-modal')">
-        <p>Xuelan Chen</p>
-      </div>
-      
-      <div>
-        <img src="/img/lpp.jpg" alt="Pengpeng Liu" onclick="openModal('lpp-modal')">
-        <p>Pengpeng Liu</p>
-      </div>
-      
-      <div>
-        <img src="/img/tp.jpg" alt="Ping Tan" onclick="openModal('tp-modal')">
-        <p>Ping Tan</p>
-      </div>
-      
-      <div>
-        <img src="/img/pxy.jpg" alt="Xiangyu Pan" onclick="openModal('pxy-modal')">
-        <p>Xiangyu Pan</p>
-      </div>
-      
-      <div>
-        <img src="/img/ql.jpg" alt="Lu Qi" onclick="openModal('ql-modal')">
-        <p>Lu Qi</p>
-      </div>
-      
-      <div>
-        <img src="/img/zl.jpg" alt="Lu Zhang" onclick="openModal('zl-modal')">
-        <p>Lu Zhang</p>
-      </div>
-      
-      <div>
-        <img src="/img/wyj.jpg" alt="Yingjie Wang" onclick="openModal('wyj11-modal')">
-        <p>Yingjie Wang</p>
-      </div>
-      
-      <div>
-        <img src="/img/xj.jpg" alt="Jing Xu" onclick="openModal('xj-modal')">
-        <p>Jing Xu</p>
-      </div>
-      
-      <div>
-        <img src="/img/djj.jpg" alt="Jiajia Du" onclick="openModal('djj-modal')">
-        <p>Jiajia Du</p>
-      </div>
-      
-    </div>
-    
-    
-    <div id="dxf-modal" class="modal">
-      <div class="modal-content">
-        <span class="close" onclick="closeModal('dxf-modal')">&times;</span>
-        <h3>Xiaofeng Deng</h3>
+        <span class="close" onclick="closeModal('zzk-modal')">&times;</span>
+        <h3>Zhengkun Zhang</h3>
     
         <p><strong>Education:</strong></p>
-        <div class="multiline">BS, Nanjing Medical University
+        <div class="multiline">BS, Sichuan University.
 </div>
     
-        
         <p><strong>Research Interest:</strong></p>
-        <div class="multiline">Research on the Mechanism of Immune Therapy Resistance and Epigenetic Genes in Lung Squamous Cell Carcinoma
-</div>
-        
-
-        
-    
-        
-    
-        
-    
-        
-      </div>
-    </div>
-    
-    <div id="zms-modal" class="modal">
-      <div class="modal-content">
-        <span class="close" onclick="closeModal('zms-modal')">&times;</span>
-        <h3>Mengsha Zhang</h3>
-    
-        <p><strong>Education:</strong></p>
-        <div class="multiline">B.S., Sichuan Agricultural University
-M.S., Sichuan University
-Ph.D., Sichuan University
+        <div class="multiline">Key molecular features and potential treatment targets in the development and treatment of lung squamous cell carcinoma.
 </div>
     
-        
-        <p><strong>Research Interest:</strong></p>
-        <div class="multiline">Mechanisms and Potential Therapeutic Targets in Gastric Cancer
-</div>
-        
-
         
     
         
         <p><strong>Publications:</strong></p>
-        <div class="multiline">EZH2 loss promotes gastric squamous cell carcinoma. Nature communications, 2025.
-Dissecting the genetic and microenvironmental factors of gastric tumorigenesis in mice. Cell reports.2022.
-Epigenetic reprogramming in gastrointestinal cancer: biology and translational perspectives. MedComm.2024  \
+        <div class="multiline">Current and future therapies for small cell lung carcinoma. J Hematol Oncol. 2025 Apr 1;18(1):37. doi: 10.1186/s13045-025-01690-6. PMID: 40170056; PMCID: PMC11959764.
 </div>
         
     
@@ -1820,582 +1200,1220 @@ Epigenetic reprogramming in gastrointestinal cancer: biology and translational p
     
         
         <p><strong>Reward:</strong></p>
-        <div class="multiline">WESTVAC Innovation Scholarship
+        <div class="multiline">National Scholarship.
+</div>
+        
+      </div>
+    </div>
+    
+    <div id="lx-modal" class="modal">
+      <div class="modal-content">
+        <span class="close" onclick="closeModal('lx-modal')">&times;</span>
+        <h3>Xu Liu</h3>
+    
+        <p><strong>Education:</strong></p>
+        <div class="multiline">BS, Sichuan University of Science & Engineering.
+</div>
+    
+        <p><strong>Research Interest:</strong></p>
+        <div class="multiline">Elucidating tumor regulatory mechanisms through multi-omics integration, spatial transcriptomics profiling, and in silico genetic perturbation.
+</div>
+    
+        
+    
+        
+    
+        
+    
+        
+      </div>
+    </div>
+    
+    <div id="xy-modal" class="modal">
+      <div class="modal-content">
+        <span class="close" onclick="closeModal('xy-modal')">&times;</span>
+        <h3>Yuan Xiao</h3>
+    
+        <p><strong>Education:</strong></p>
+        <div class="multiline">B.Ag., Sichuan Agricultural University
+</div>
+    
+        <p><strong>Research Interest:</strong></p>
+        <div class="multiline">Gene editing tools and the mechanisms underlying the occurrence and impact of large-scale copy number variations (CNVs)
+</div>
+    
+        
+    
+        
+        <p><strong>Publications:</strong></p>
+        <div class="multiline">None
+</div>
+        
+    
+        
+    
+        
+        <p><strong>Reward:</strong></p>
+        <div class="multiline">None
+</div>
+        
+      </div>
+    </div>
+    
+    <div id="zyl-modal" class="modal">
+      <div class="modal-content">
+        <span class="close" onclick="closeModal('zyl-modal')">&times;</span>
+        <h3>Yilu Zhang</h3>
+    
+        <p><strong>Education:</strong></p>
+        <div class="multiline">BS, Southwest Jiaotong University.
+</div>
+    
+        <p><strong>Research Interest:</strong></p>
+        <div class="multiline"></div>
+    
+        
+    
+        
+    
+        
+    
+        
+      </div>
+    </div>
+    
+    <div id="lh-modal" class="modal">
+      <div class="modal-content">
+        <span class="close" onclick="closeModal('lh-modal')">&times;</span>
+        <h3>Hong Li</h3>
+    
+        <p><strong>Education:</strong></p>
+        <div class="multiline">BS, Chengdu University of Traditional Chinese Medicine, Pharmaceutical Engineering.
+</div>
+    
+        <p><strong>Research Interest:</strong></p>
+        <div class="multiline">Lung cancer pulmonary metastasis, large animal tumor models, and CRISPR-library screening.
+</div>
+    
+        
+    
+        
+    
+        
+    
+        
+      </div>
+    </div>
+    
+    <div id="lsy-modal" class="modal">
+      <div class="modal-content">
+        <span class="close" onclick="closeModal('lsy-modal')">&times;</span>
+        <h3>Siyu Liu</h3>
+    
+        <p><strong>Education:</strong></p>
+        <div class="multiline">BS, Sichuan University.
+</div>
+    
+        <p><strong>Research Interest:</strong></p>
+        <div class="multiline">Investigating mechanisms of chemoresistance in small cell lung cancer.
+</div>
+    
+        
+    
+        
+    
+        
+    
+        
+      </div>
+    </div>
+    
+    <div id="wsq-modal" class="modal">
+      <div class="modal-content">
+        <span class="close" onclick="closeModal('wsq-modal')">&times;</span>
+        <h3>Shuqing Wang</h3>
+    
+        <p><strong>Education:</strong></p>
+        <div class="multiline">2022–present, Sichuan University.
+</div>
+    
+        <p><strong>Research Interest:</strong></p>
+        <div class="multiline">AI-assisted molecular design and synthesis validation.
+Tumor immune mechanisms.
+Mechanisms of acquired resistance to immunosuppressants.
+Resistance mechanisms of antibody-drug conjugates (ADCs).
+</div>
+    
+        
+    
+        
+    
+        
+    
+        
+        <p><strong>Reward:</strong></p>
+        <div class="multiline">2023–2024 Sichuan University Undergraduate Single-Item First-Class Scholarship.
+2022–2023 Sichuan University Undergraduate Single-Item Second-Class Scholarship.
+</div>
+        
+      </div>
+    </div>
+    
+    <div id="ljy-modal" class="modal">
+      <div class="modal-content">
+        <span class="close" onclick="closeModal('ljy-modal')">&times;</span>
+        <h3>Jiayao Li</h3>
+    
+        <p><strong>Education:</strong></p>
+        <div class="multiline">BSc, Sichuan University.
+</div>
+    
+        <p><strong>Research Interest:</strong></p>
+        <div class="multiline">Research on tumor immunotherapy and its mechanisms of drug resistance.
+</div>
+    
+        
+    
+        
+        <p><strong>Publications:</strong></p>
+        <div class="multiline">Primary and Orthotopic Murine Models of Nasopharyngeal Carcinoma Reveal Molecular Mechanisms Underlying its Malignant Progression. Advanced Science. 2024. 
+</div>
+        
+    
+        
+    
+        
+        <p><strong>Reward:</strong></p>
+        <div class="multiline">National scholarship
+2023-2024, WESTVAC Innovation Scholarship    
+</div>
+        
+      </div>
+    </div>
+    
+    <div id="bzy-modal" class="modal">
+      <div class="modal-content">
+        <span class="close" onclick="closeModal('bzy-modal')">&times;</span>
+        <h3>Zhiyu Bai</h3>
+    
+        <p><strong>Education:</strong></p>
+        <div class="multiline">BS, Shanxi University.
+</div>
+    
+        <p><strong>Research Interest:</strong></p>
+        <div class="multiline">Exploring the regulatory mechanisms of resistance to tumor immunotherapy, identifying novel anti-tumor therapeutic targets, and focusing on the rational design and optimization of functional bridgeRNA.
+</div>
+    
+        
+    
+        
+    
+        
+    
+        
+        <p><strong>Reward:</strong></p>
+        <div class="multiline">2025–2026 National Scholarship
+</div>
+        
+      </div>
+    </div>
+    
+
+
+    
+  <h2 style="margin-top: 4rem;">Clinical Student</h2>
+  <p style="text-align: center; font-size: 1.8rem;">Click on a member to learn more.</p>
+
+  <div class="member-grid">
+    
+    <div>
+      <img src="/labmember_pic/phd/yy.JPG" alt="Yang Yang (PhD)" onclick="openModal('yy-modal')">
+      <p>Yang Yang (PhD)</p>
+   </div>
+   
+    <div>
+      <img src="/labmember_pic/phd/szl.PNG" alt="Zeliang Shen" onclick="openModal('szl-modal')">
+      <p>Zeliang Shen</p>
+   </div>
+   
+  </div>
+
+  
+  <div id="yy-modal" class="modal">
+    <div class="modal-content">
+      <span class="close" onclick="closeModal('yy-modal')">&times;</span>
+      <h3>Yang Yang (PhD)</h3>
+
+      <p><strong>Education:</strong></p>
+      <div class="multiline">BS, Lanzhou University
+MS, West China hospital of Sichuan University 
+</div>
+
+      <p><strong>Research Interest:</strong></p>
+      <div class="multiline">Digestive cancer
+</div>
+
+      
+
+      
+      <p><strong>Publications:</strong></p>
+      <div class="multiline">Protein tyrosine kinase inhibitor resistance in malignant tumors: molecular mechanisms and future perspective. Signal Transduct Target Ther. (2022)
+</div>
+      
+
+     
+
+      
+      <p><strong>Reward:</strong></p>
+      <div class="multiline">National scholarship.
+</div>
+      
+    </div>
+  </div>
+  
+  <div id="szl-modal" class="modal">
+    <div class="modal-content">
+      <span class="close" onclick="closeModal('szl-modal')">&times;</span>
+      <h3>Zeliang Shen</h3>
+
+      <p><strong>Education:</strong></p>
+      <div class="multiline">BM, Tongji University.
+MM, Sichuan University.
+</div>
+
+      <p><strong>Research Interest:</strong></p>
+      <div class="multiline">Development of cancer models of acquired resistance to immunotherapy.
+Mechanistic studies of acquired resistance to cancer immunotherapy.
+</div>
+
+      
+
+      
+      <p><strong>Publications:</strong></p>
+      <div class="multiline">A Recognition System for Diagnosing Salivary Gland Neoplasms Based on Vision Transformer. Am J Pathol. 2025.
+</div>
+      
+
+     
+
+      
+    </div>
+  </div>
+  
+
+  
+  <h2 style="margin-top: 4rem;">Laboratory Assistants</h2>
+  <div class="member-grid">
+    
+  </div>
+  
+
+
+  
+  <h2 style="margin-top: 4rem;">Alumni</h2>
+
+  <div class="alumni-directory">
+    
+
+    
+      
+      
+        <section class="alumni-section">
+          <h3 class="alumni-section-title">Postdoctoral Fellows</h3>
+          <div class="alumni-list">
+            
+              
+              <div class="alumni-entry">
+                
+                  <button type="button" class="alumni-name alumni-link" onclick="openModal('alumni-wbh-modal')" aria-haspopup="dialog" aria-controls="alumni-wbh-modal">Baohong Wu</button>
+                
+                <span class="alumni-year"><span title="Enrollment to PhD graduation years; ? = unknown">2016-2022</span></span>
+              </div>
+            
+              
+              <div class="alumni-entry">
+                
+                  <button type="button" class="alumni-name alumni-link" onclick="openModal('alumni-wj-modal')" aria-haspopup="dialog" aria-controls="alumni-wj-modal">Wang Jian</button>
+                
+                <span class="alumni-year"><span title="Enrollment to PhD graduation years; ? = unknown">2016-2021</span></span>
+              </div>
+            
+              
+              <div class="alumni-entry">
+                
+                  <button type="button" class="alumni-name alumni-link" onclick="openModal('alumni-wk-modal')" aria-haspopup="dialog" aria-controls="alumni-wk-modal">Kan Wu</button>
+                
+                <span class="alumni-year"></span>
+              </div>
+            
+              
+              <div class="alumni-entry">
+                
+                  <button type="button" class="alumni-name alumni-link" onclick="openModal('alumni-wzw-modal')" aria-haspopup="dialog" aria-controls="alumni-wzw-modal">Zhongwang Wang</button>
+                
+                <span class="alumni-year"><span title="Enrollment to PhD graduation years; ? = unknown">2018-2026</span></span>
+              </div>
+            
+              
+              <div class="alumni-entry">
+                
+                  <button type="button" class="alumni-name alumni-link" onclick="openModal('alumni-zq-modal')" aria-haspopup="dialog" aria-controls="alumni-zq-modal">Qi Zhang</button>
+                
+                <span class="alumni-year"><span title="Enrollment to PhD graduation years; ? = unknown">2015-2020</span></span>
+              </div>
+            
+              
+              <div class="alumni-entry">
+                
+                  <span class="alumni-name">Linjie Guo</span>
+                
+                <span class="alumni-year"></span>
+              </div>
+            
+              
+              <div class="alumni-entry">
+                
+                  <span class="alumni-name">Li Liu</span>
+                
+                <span class="alumni-year"></span>
+              </div>
+            
+              
+              <div class="alumni-entry">
+                
+                  <span class="alumni-name">Zhenghao Lu</span>
+                
+                <span class="alumni-year"></span>
+              </div>
+            
+              
+              <div class="alumni-entry">
+                
+                  <span class="alumni-name">Lei Lv</span>
+                
+                <span class="alumni-year"></span>
+              </div>
+            
+              
+              <div class="alumni-entry">
+                
+                  <span class="alumni-name">Feifei Na</span>
+                
+                <span class="alumni-year"></span>
+              </div>
+            
+              
+              <div class="alumni-entry">
+                
+                  <span class="alumni-name">Jingyao Chen</span>
+                
+                <span class="alumni-year"></span>
+              </div>
+            
+              
+              <div class="alumni-entry">
+                
+                  <span class="alumni-name">Xuelan Chen</span>
+                
+                <span class="alumni-year"><span title="Enrollment to PhD graduation years; ? = unknown">2017-2022</span></span>
+              </div>
+            
+              
+              <div class="alumni-entry">
+                
+                  <span class="alumni-name">Pengpeng Liu</span>
+                
+                <span class="alumni-year"></span>
+              </div>
+            
+              
+              <div class="alumni-entry">
+                
+                  <span class="alumni-name">Ping Tan</span>
+                
+                <span class="alumni-year"></span>
+              </div>
+            
+          </div>
+        </section>
+      
+    
+      
+      
+        <section class="alumni-section">
+          <h3 class="alumni-section-title">PhD Graduates</h3>
+          <div class="alumni-list">
+            
+              
+              <div class="alumni-entry">
+                
+                  <button type="button" class="alumni-name alumni-link" onclick="openModal('alumni-dsq-modal')" aria-haspopup="dialog" aria-controls="alumni-dsq-modal">Siqi Dai</button>
+                
+                <span class="alumni-year"><span title="Enrollment-graduation years; ? = unknown">2020-2026</span></span>
+              </div>
+            
+              
+              <div class="alumni-entry">
+                
+                  <button type="button" class="alumni-name alumni-link" onclick="openModal('alumni-dxt-modal')" aria-haspopup="dialog" aria-controls="alumni-dxt-modal">Xintong Deng</button>
+                
+                <span class="alumni-year"><span title="Enrollment-graduation years; ? = unknown">2020-2026</span></span>
+              </div>
+            
+              
+              <div class="alumni-entry">
+                
+                  <button type="button" class="alumni-name alumni-link" onclick="openModal('alumni-zlx-modal')" aria-haspopup="dialog" aria-controls="alumni-zlx-modal">Lanxin Zhang</button>
+                
+                <span class="alumni-year"><span title="Enrollment-graduation years; ? = unknown">2020-2026</span></span>
+              </div>
+            
+              
+              <div class="alumni-entry">
+                
+                  <button type="button" class="alumni-name alumni-link" onclick="openModal('alumni-zms-modal')" aria-haspopup="dialog" aria-controls="alumni-zms-modal">Mengsha Zhang</button>
+                
+                <span class="alumni-year"><span title="Enrollment-graduation years; ? = unknown">2018-2025</span></span>
+              </div>
+            
+              
+              <div class="alumni-entry">
+                
+                  <span class="alumni-name">Xiangyu Pan</span>
+                
+                <span class="alumni-year"><span title="Enrollment-graduation years; ? = unknown">2019-2023</span></span>
+              </div>
+            
+              
+              <div class="alumni-entry">
+                
+                  <span class="alumni-name">Lu Qi</span>
+                
+                <span class="alumni-year"><span title="Enrollment-graduation years; ? = unknown">?-2023</span></span>
+              </div>
+            
+              
+              <div class="alumni-entry">
+                
+                  <span class="alumni-name">Jiajia Du</span>
+                
+                <span class="alumni-year"><span title="Enrollment-graduation years; ? = unknown">2018-2023</span></span>
+              </div>
+            
+              
+              <div class="alumni-entry">
+                
+                  <span class="alumni-name">Xiaohang Hang</span>
+                
+                <span class="alumni-year"><span title="Enrollment-graduation years; ? = unknown">2015-2021</span></span>
+              </div>
+            
+              
+              <div class="alumni-entry">
+                
+                  <span class="alumni-name">Jing Xu</span>
+                
+                <span class="alumni-year"><span title="Enrollment-graduation years; ? = unknown">2017-2021</span></span>
+              </div>
+            
+              
+              <div class="alumni-entry">
+                
+                  <span class="alumni-name">Chao Liu</span>
+                
+                <span class="alumni-year"><span title="Enrollment-graduation years; ? = unknown">2015-2021</span></span>
+              </div>
+            
+              
+              <div class="alumni-entry">
+                
+                  <span class="alumni-name">Mei Chen</span>
+                
+                <span class="alumni-year"><span title="Enrollment-graduation years; ? = unknown">2015-2020</span></span>
+              </div>
+            
+              
+              <div class="alumni-entry">
+                
+                  <span class="alumni-name">Shujun Li</span>
+                
+                <span class="alumni-year"><span title="Enrollment-graduation years; ? = unknown">2015-2020</span></span>
+              </div>
+            
+              
+              <div class="alumni-entry">
+                
+                  <span class="alumni-name">Yi Yang</span>
+                
+                <span class="alumni-year"><span title="Enrollment-graduation years; ? = unknown">2016-2020</span></span>
+              </div>
+            
+              
+              <div class="alumni-entry">
+                
+                  <span class="alumni-name">Xi Huang</span>
+                
+                <span class="alumni-year"><span title="Enrollment-graduation years; ? = unknown">2015-2019</span></span>
+              </div>
+            
+              
+              <div class="alumni-entry">
+                
+                  <span class="alumni-name">Zhengmin Xu</span>
+                
+                <span class="alumni-year"><span title="Enrollment-graduation years; ? = unknown">2014-2017</span></span>
+              </div>
+            
+              
+              <div class="alumni-entry">
+                
+                  <button type="button" class="alumni-name alumni-link" onclick="openModal('alumni-wyj-modal')" aria-haspopup="dialog" aria-controls="alumni-wyj-modal">Yuanjun Wu</button>
+                
+                <span class="alumni-year"></span>
+              </div>
+            
+          </div>
+        </section>
+      
+    
+      
+      
+        <section class="alumni-section">
+          <h3 class="alumni-section-title">Master&#39;s Graduates</h3>
+          <div class="alumni-list">
+            
+              
+              <div class="alumni-entry">
+                
+                  <button type="button" class="alumni-name alumni-link" onclick="openModal('alumni-lyx-modal')" aria-haspopup="dialog" aria-controls="alumni-lyx-modal">Yanxin Li</button>
+                
+                <span class="alumni-year"><span title="Enrollment-graduation years; ? = unknown">2023-2026</span></span>
+              </div>
+            
+              
+              <div class="alumni-entry">
+                
+                  <button type="button" class="alumni-name alumni-link" onclick="openModal('alumni-zsh-modal')" aria-haspopup="dialog" aria-controls="alumni-zsh-modal">Shuhao Zhou</button>
+                
+                <span class="alumni-year"><span title="Enrollment-graduation years; ? = unknown">2023-2026</span></span>
+              </div>
+            
+              
+              <div class="alumni-entry">
+                
+                  <button type="button" class="alumni-name alumni-link" onclick="openModal('alumni-dxf-modal')" aria-haspopup="dialog" aria-controls="alumni-dxf-modal">Xiaofeng Deng</button>
+                
+                <span class="alumni-year"><span title="Enrollment-graduation years; ? = unknown">2022-2025</span></span>
+              </div>
+            
+              
+              <div class="alumni-entry">
+                
+                  <span class="alumni-name">Yingjie Wang</span>
+                
+                <span class="alumni-year"><span title="Enrollment-graduation years; ? = unknown">2021-2024</span></span>
+              </div>
+            
+              
+              <div class="alumni-entry">
+                
+                  <span class="alumni-name">Lu Zhang</span>
+                
+                <span class="alumni-year"><span title="Enrollment-graduation years; ? = unknown">2020-2023</span></span>
+              </div>
+            
+              
+              <div class="alumni-entry">
+                
+                  <span class="alumni-name">Lei Zhao</span>
+                
+                <span class="alumni-year"><span title="Enrollment-graduation years; ? = unknown">2019-2022</span></span>
+              </div>
+            
+              
+              <div class="alumni-entry">
+                
+                  <span class="alumni-name">Pengliang Chi</span>
+                
+                <span class="alumni-year"></span>
+              </div>
+            
+              
+              <div class="alumni-entry">
+                
+                  <span class="alumni-name">Dan Liao</span>
+                
+                <span class="alumni-year"></span>
+              </div>
+            
+              
+              <div class="alumni-entry">
+                
+                  <span class="alumni-name">Lin Luo</span>
+                
+                <span class="alumni-year"></span>
+              </div>
+            
+              
+              <div class="alumni-entry">
+                
+                  <span class="alumni-name">Kaidou Shi</span>
+                
+                <span class="alumni-year"></span>
+              </div>
+            
+          </div>
+        </section>
+      
+    
+      
+      
+    
+  </div>
+
+  
+  
+    
+    
+      <div id="alumni-wbh-modal" class="modal" role="dialog" aria-modal="true" aria-label="Baohong Wu">
+        <div class="modal-content">
+          <span class="close" onclick="closeModal('alumni-wbh-modal')" role="button" tabindex="0" aria-label="Close" onkeydown="if(event.key === 'Enter' || event.key === ' '){event.preventDefault();closeModal('alumni-wbh-modal');}">&times;</span>
+          <h3>Baohong Wu</h3>
+          
+            <p><strong>Education:</strong></p>
+            <div class="multiline">B.S.  ChongQing University of Arts and Science
+M.S.  Sichuan University
+Ph.D. Sichuan University
+</div>
+          
+          
+            <p><strong>Research Interest:</strong></p>
+            <div class="multiline">1)	The role and mechanisms of alternative splicing underlying stepwise leukemogenesis
+2)	Characterizing the tipping point of malignant transformation along the tumor progression trajectory
+3)	Elucidating the mechanisms of cell-cell interactions in tumor immune evasion
+</div>
+          
+          
+          
+            <p><strong>Publications:</strong></p>
+            <div class="multiline">1). Wu B#, Chen X#, Pan X# et al. Single-cell transcriptome analyses reveal critical roles of RNA splicing during leukemia progression. PLOS Biology. 2023
+2). Hang XH#, Zhao L#, Wu B# et al.BCL-2 isoform β promotes angiogenesis by TRiC-mediated upregulation of VEGF-A in lymphoma. Oncogene. 2022、
+3). Wu B et al. Epigenetic drug library screening identified an LSD1 inhibitor to target UTX-deficient cells for differentiation therapy. Signal Transduction and Targeted Therapy. 2019 
+</div>
+          
+          
+            <p><strong>Fundings:</strong></p>
+            <div class="multiline">1). the National Natural Science Foundation of China
+2). the Natural Science Foundation of Sichuan Province of China
+3). the China Postdoctoral Science Foundation
+4). the China Postdoctoral Science Foundation
+5). the Post-Doctor Research Project of Sichuan University
+</div>
+          
+          
+            <p><strong>Reward:</strong></p>
+            <div class="multiline">1). National scholarship (2018)
+2). Outstanding PhD graduates of Sichuan University (2022)
+</div>
+          
+        </div>
+      </div>
+    
+  
+    
+    
+      <div id="alumni-wj-modal" class="modal" role="dialog" aria-modal="true" aria-label="Wang Jian">
+        <div class="modal-content">
+          <span class="close" onclick="closeModal('alumni-wj-modal')" role="button" tabindex="0" aria-label="Close" onkeydown="if(event.key === 'Enter' || event.key === ' '){event.preventDefault();closeModal('alumni-wj-modal');}">&times;</span>
+          <h3>Wang Jian</h3>
+          
+            <p><strong>Education:</strong></p>
+            <div class="multiline">B.S.  Chengdu University of Technology
+M.S.  Sichuan University
+Ph.D. West China Hospital, Sichuan University
+</div>
+          
+          
+            <p><strong>Research Interest:</strong></p>
+            <div class="multiline">Esophageal carcinoma primary orthotopic animal model; Spatial molecular pathology; Spatial transcriptome sequencing.</div>
+          
+          
+          
+            <p><strong>Publications:</strong></p>
+            <div class="multiline">1.	A platform of functional studies of ESCCassociated gene mutations identifies the roles of TGFBR2 in ESCC progression and metastasis, Cell Reports, 2024, 43(11)
+2.	Identifying a confused cell identity for esophageal squamous cell carcinoma, Signal Transduction and Targeted Therapy, 2022, 7(5): 1692-1702
+3.	Primary and Orthotopic Murine Models of Nasopharyngeal Carcinoma Reveal Molecular Mechanisms Underlying its Malignant Progression, Advanced Science, 2024, Adv. Sci. 2024(2403161)
+</div>
+          
+          
+          
+        </div>
+      </div>
+    
+  
+    
+    
+      <div id="alumni-wk-modal" class="modal" role="dialog" aria-modal="true" aria-label="Kan Wu">
+        <div class="modal-content">
+          <span class="close" onclick="closeModal('alumni-wk-modal')" role="button" tabindex="0" aria-label="Close" onkeydown="if(event.key === 'Enter' || event.key === ' '){event.preventDefault();closeModal('alumni-wk-modal');}">&times;</span>
+          <h3>Kan Wu</h3>
+          
+            <p><strong>Education:</strong></p>
+            <div class="multiline">Bachelor of Medicine: Lanzhou University (Clinical Medicine)
+M.M & M.D: Sichuan University (Surgery, Urology)
+</div>
+          
+          
+            <p><strong>Research Interest:</strong></p>
+            <div class="multiline">Basic and clinical studies in urological tumors, focusing on molecular mechanisms, therapeutic strategies, and clinical outcomes.</div>
+          
+          
+          
+            <p><strong>Publications:</strong></p>
+            <div class="multiline">1.   Wang M*, Chen X*, Tan P*，et al., Acquired semi-squamatization during chemo treatment suggests a differentiation therapy for bladder cancer. Cancer Cell, 2022
+2.	 Discovery of a glucocorticoid receptor (GR) activity signature correlates with immune cell infiltration in adrenocortical carcinoma. Journal for ImmunoTherapy of Cancer. 2023. 
+2.	 Clinicopathologic characteristics and outcomes of prostate cancer incidentally discovered at the time of radical cystoprostatectomy: a population-based cohort study. Int J Surg.
+3.	 Benefit of Postoperative Radiotherapy for Patients With Nonmetastatic Adrenocortical Carcinoma: A Population-Based Analysis. Journal of the National Comprehensive Cancer Network. 
+</div>
+          
+          
+            <p><strong>Fundings:</strong></p>
+            <div class="multiline">1. National Natural Science Foundation of China
+2. National-funded Postdoctoral Researcher Program (Category C)
+3. Sichuan Provincial Natural Science Foundation
+3. China Postdoctoral Science Foundation
+5. Postdoctor Research Fund of West China Hospital, Sichuan University
+</div>
+          
+          
+        </div>
+      </div>
+    
+  
+    
+    
+      <div id="alumni-wzw-modal" class="modal" role="dialog" aria-modal="true" aria-label="Zhongwang Wang">
+        <div class="modal-content">
+          <span class="close" onclick="closeModal('alumni-wzw-modal')" role="button" tabindex="0" aria-label="Close" onkeydown="if(event.key === 'Enter' || event.key === ' '){event.preventDefault();closeModal('alumni-wzw-modal');}">&times;</span>
+          <h3>Zhongwang Wang</h3>
+          
+            <p><strong>Education:</strong></p>
+            <div class="multiline">MBBS, Southeast University
+MMSc, Sichuan University
+MD, Sichuan University
+</div>
+          
+          
+            <p><strong>Research Interest:</strong></p>
+            <div class="multiline">Investigating the pathogenesis and novel therapeutic strategies for hematologic malignancies.
+</div>
+          
+          
+          
+            <p><strong>Publications:</strong></p>
+            <div class="multiline">DNMT3AR882H accelerates angioimmunoblastic T-cell lymphoma in mice. oncogene.2023
+</div>
+          
+          
+          
+        </div>
+      </div>
+    
+  
+    
+    
+      <div id="alumni-zq-modal" class="modal" role="dialog" aria-modal="true" aria-label="Qi Zhang">
+        <div class="modal-content">
+          <span class="close" onclick="closeModal('alumni-zq-modal')" role="button" tabindex="0" aria-label="Close" onkeydown="if(event.key === 'Enter' || event.key === ' '){event.preventDefault();closeModal('alumni-zq-modal');}">&times;</span>
+          <h3>Qi Zhang</h3>
+          
+            <p><strong>Education:</strong></p>
+            <div class="multiline">BS, Southwest Jiaotong University 
+MS/PhD, National Key Laboratory of Biotherapy, Sichuan University
+Assistant Researcher/Postdoctoral Fellow (2022.7–present), supervised by Prof. Liu Yu
+</div>
+          
+          
+            <p><strong>Research Interest:</strong></p>
+            <div class="multiline">Investigating the functional roles of chromosomal abnormalities in the pathogenesis and progression of leukemia.
+</div>
+          
+          
+          
+            <p><strong>Publications:</strong></p>
+            <div class="multiline">First-author publications: Blood, JCI Insight
+Co-authored publications: Cancer Discovery, Cancer Cell, Cell Reports
+</div>
+          
+          
+            <p><strong>Fundings:</strong></p>
+            <div class="multiline">- National Natural Science Foundation of China
+- China Postdoctoral Science Foundation 
+</div>
+          
+          
+            <p><strong>Reward:</strong></p>
+            <div class="multiline">National Funded Postdoctoral Researcher Program (Grade B, 2023) 
+</div>
+          
+        </div>
+      </div>
+    
+  
+    
+    
+  
+    
+    
+  
+    
+    
+  
+    
+    
+  
+    
+    
+  
+    
+    
+  
+    
+    
+  
+    
+    
+  
+    
+    
+  
+    
+    
+      <div id="alumni-dsq-modal" class="modal" role="dialog" aria-modal="true" aria-label="Siqi Dai">
+        <div class="modal-content">
+          <span class="close" onclick="closeModal('alumni-dsq-modal')" role="button" tabindex="0" aria-label="Close" onkeydown="if(event.key === 'Enter' || event.key === ' '){event.preventDefault();closeModal('alumni-dsq-modal');}">&times;</span>
+          <h3>Siqi Dai</h3>
+          
+            <p><strong>Education:</strong></p>
+            <div class="multiline">BS, Sichuan Agricultural University
+</div>
+          
+          
+            <p><strong>Research Interest:</strong></p>
+            <div class="multiline">Precision treatment of endometrial cancer
+Exploration of Chemotherapy Resistance Mechanism in Small Cell Lung Cancer
+</div>
+          
+          
+          
+            <p><strong>Publications:</strong></p>
+            <div class="multiline">A New Type of Endometrial Cancer Models in Mice Revealing the Functional Roles of Genetic Drivers and Exploring their Susceptibilities.Advanced Science.2023
+</div>
+          
+          
+          
+        </div>
+      </div>
+    
+  
+    
+    
+      <div id="alumni-dxt-modal" class="modal" role="dialog" aria-modal="true" aria-label="Xintong Deng">
+        <div class="modal-content">
+          <span class="close" onclick="closeModal('alumni-dxt-modal')" role="button" tabindex="0" aria-label="Close" onkeydown="if(event.key === 'Enter' || event.key === ' '){event.preventDefault();closeModal('alumni-dxt-modal');}">&times;</span>
+          <h3>Xintong Deng</h3>
+          
+            <p><strong>Education:</strong></p>
+            <div class="multiline">BS, Sichuan University.
+</div>
+          
+          
+            <p><strong>Research Interest:</strong></p>
+            <div class="multiline">Molecular pathogenesis of hematologic malignancies.
+</div>
+          
+          
+          
+          
+          
+        </div>
+      </div>
+    
+  
+    
+    
+      <div id="alumni-zlx-modal" class="modal" role="dialog" aria-modal="true" aria-label="Lanxin Zhang">
+        <div class="modal-content">
+          <span class="close" onclick="closeModal('alumni-zlx-modal')" role="button" tabindex="0" aria-label="Close" onkeydown="if(event.key === 'Enter' || event.key === ' '){event.preventDefault();closeModal('alumni-zlx-modal');}">&times;</span>
+          <h3>Lanxin Zhang</h3>
+          
+            <p><strong>Education:</strong></p>
+            <div class="multiline">BS, Sichuan Agricultural University
+</div>
+          
+          
+            <p><strong>Research Interest:</strong></p>
+            <div class="multiline">Research on the Tumorigenesis Mechanism of Hematological Tumors
+</div>
+          
+          
+          
+          
+          
+            <p><strong>Reward:</strong></p>
+            <div class="multiline">Chen Yuxin First-Class Scholarship for Outstanding Students
+</div>
+          
+        </div>
+      </div>
+    
+  
+    
+    
+      <div id="alumni-wyj-modal" class="modal" role="dialog" aria-modal="true" aria-label="Yuanjun Wu">
+        <div class="modal-content">
+          <span class="close" onclick="closeModal('alumni-wyj-modal')" role="button" tabindex="0" aria-label="Close" onkeydown="if(event.key === 'Enter' || event.key === ' '){event.preventDefault();closeModal('alumni-wyj-modal');}">&times;</span>
+          <h3>Yuanjun Wu</h3>
+          
+            <p><strong>Education:</strong></p>
+            <div class="multiline">BS, Xi'an Jiaotong University
+</div>
+          
+          
+            <p><strong>Research Interest:</strong></p>
+            <div class="multiline">Lung cancer radiotherapy and immunotherapy.
+</div>
+          
+          
+          
+          
+          
+            <p><strong>Reward:</strong></p>
+            <div class="multiline">Abbott Nutrition Scholarship (2023)
+</div>
+          
+        </div>
+      </div>
+    
+  
+    
+    
+      <div id="alumni-zms-modal" class="modal" role="dialog" aria-modal="true" aria-label="Mengsha Zhang">
+        <div class="modal-content">
+          <span class="close" onclick="closeModal('alumni-zms-modal')" role="button" tabindex="0" aria-label="Close" onkeydown="if(event.key === 'Enter' || event.key === ' '){event.preventDefault();closeModal('alumni-zms-modal');}">&times;</span>
+          <h3>Mengsha Zhang</h3>
+          
+            <p><strong>Education:</strong></p>
+            <div class="multiline">B.S., Sichuan Agricultural University
+M.S., Sichuan University
+Ph.D., Sichuan University
+</div>
+          
+          
+            <p><strong>Research Interest:</strong></p>
+            <div class="multiline">Mechanisms and Potential Therapeutic Targets in Gastric Cancer
+</div>
+          
+          
+          
+            <p><strong>Publications:</strong></p>
+            <div class="multiline">EZH2 loss promotes gastric squamous cell carcinoma. Nature communications, 2025.
+Dissecting the genetic and microenvironmental factors of gastric tumorigenesis in mice. Cell reports.2022.
+Epigenetic reprogramming in gastrointestinal cancer: biology and translational perspectives. MedComm.2024  \
+</div>
+          
+          
+          
+            <p><strong>Reward:</strong></p>
+            <div class="multiline">WESTVAC Innovation Scholarship
 Outstanding Graduate of Sichuan University
 Outstanding Postgraduate of Sichuan University
 </div>
-        
+          
+        </div>
       </div>
-    </div>
     
-    <div id="cm-modal" class="modal">
-      <div class="modal-content">
-        <span class="close" onclick="closeModal('cm-modal')">&times;</span>
-        <h3>Mei Chen</h3>
+  
     
-        <p><strong>Education:</strong></p>
-        <div class="multiline">PhD
+    
+  
+    
+    
+  
+    
+    
+  
+    
+    
+  
+    
+    
+  
+    
+    
+  
+    
+    
+  
+    
+    
+  
+    
+    
+  
+    
+    
+  
+    
+    
+  
+    
+    
+      <div id="alumni-lyx-modal" class="modal" role="dialog" aria-modal="true" aria-label="Yanxin Li">
+        <div class="modal-content">
+          <span class="close" onclick="closeModal('alumni-lyx-modal')" role="button" tabindex="0" aria-label="Close" onkeydown="if(event.key === 'Enter' || event.key === ' '){event.preventDefault();closeModal('alumni-lyx-modal');}">&times;</span>
+          <h3>Yanxin Li</h3>
+          
+            <p><strong>Education:</strong></p>
+            <div class="multiline">BS, Yanbian University
 </div>
-    
-        
-
-        
-    
-        
-    
-        
-    
-        
-      </div>
-    </div>
-    
-    <div id="cpl11-modal" class="modal">
-      <div class="modal-content">
-        <span class="close" onclick="closeModal('cpl11-modal')">&times;</span>
-        <h3>Pengliang Chi</h3>
-    
-        <p><strong>Education:</strong></p>
-        <div class="multiline">Master
+          
+          
+            <p><strong>Research Interest:</strong></p>
+            <div class="multiline">The Molecular Mechanisms of Hematologic Malignancy Onset and Progression, and Targeted Therapy.
 </div>
-    
-        
-
-        
-    
-        
-    
-        
-    
-        
-      </div>
-    </div>
-    
-    <div id="glj-modal" class="modal">
-      <div class="modal-content">
-        <span class="close" onclick="closeModal('glj-modal')">&times;</span>
-        <h3>Linjie Guo</h3>
-    
-        <p><strong>Education:</strong></p>
-        <div class="multiline">Postdoc
+          
+          
+          
+          
+          
+            <p><strong>Reward:</strong></p>
+            <div class="multiline">Sichuan University Graduate Scholarship
 </div>
-    
-        
-
-        
-    
-        
-    
-        
-    
-        
+          
+        </div>
       </div>
-    </div>
     
-    <div id="hxh-modal" class="modal">
-      <div class="modal-content">
-        <span class="close" onclick="closeModal('hxh-modal')">&times;</span>
-        <h3>Xiaohang Hang</h3>
+  
     
-        <p><strong>Education:</strong></p>
-        <div class="multiline">PhD
+    
+      <div id="alumni-zsh-modal" class="modal" role="dialog" aria-modal="true" aria-label="Shuhao Zhou">
+        <div class="modal-content">
+          <span class="close" onclick="closeModal('alumni-zsh-modal')" role="button" tabindex="0" aria-label="Close" onkeydown="if(event.key === 'Enter' || event.key === ' '){event.preventDefault();closeModal('alumni-zsh-modal');}">&times;</span>
+          <h3>Shuhao Zhou</h3>
+          
+            <p><strong>Education:</strong></p>
+            <div class="multiline">BS, Sichuan university
 </div>
-    
-        
-
-        
-    
-        
-    
-        
-    
-        
-      </div>
-    </div>
-    
-    <div id="hq-modal" class="modal">
-      <div class="modal-content">
-        <span class="close" onclick="closeModal('hq-modal')">&times;</span>
-        <h3>Xi Huang</h3>
-    
-        <p><strong>Education:</strong></p>
-        <div class="multiline">PhD
+          
+          
+            <p><strong>Research Interest:</strong></p>
+            <div class="multiline">bioinformation work in tumor and other disease.
 </div>
-    
-        
-
-        
-    
-        
-    
-        
-    
-        
+          
+          
+          
+          
+          
+        </div>
       </div>
-    </div>
     
-    <div id="ld-modal" class="modal">
-      <div class="modal-content">
-        <span class="close" onclick="closeModal('ld-modal')">&times;</span>
-        <h3>Dan Liao</h3>
+  
     
-        <p><strong>Education:</strong></p>
-        <div class="multiline">Master
+    
+      <div id="alumni-dxf-modal" class="modal" role="dialog" aria-modal="true" aria-label="Xiaofeng Deng">
+        <div class="modal-content">
+          <span class="close" onclick="closeModal('alumni-dxf-modal')" role="button" tabindex="0" aria-label="Close" onkeydown="if(event.key === 'Enter' || event.key === ' '){event.preventDefault();closeModal('alumni-dxf-modal');}">&times;</span>
+          <h3>Xiaofeng Deng</h3>
+          
+            <p><strong>Education:</strong></p>
+            <div class="multiline">BS, Nanjing Medical University
 </div>
-    
-        
-
-        
-    
-        
-    
-        
-    
-        
-      </div>
-    </div>
-    
-    <div id="lsj-modal" class="modal">
-      <div class="modal-content">
-        <span class="close" onclick="closeModal('lsj-modal')">&times;</span>
-        <h3>Shujun Li</h3>
-    
-        <p><strong>Education:</strong></p>
-        <div class="multiline">PhD
+          
+          
+            <p><strong>Research Interest:</strong></p>
+            <div class="multiline">Research on the Mechanism of Immune Therapy Resistance and Epigenetic Genes in Lung Squamous Cell Carcinoma
 </div>
-    
-        
-
-        
-    
-        
-    
-        
-    
-        
+          
+          
+          
+          
+          
+        </div>
       </div>
-    </div>
     
-    <div id="lc-modal" class="modal">
-      <div class="modal-content">
-        <span class="close" onclick="closeModal('lc-modal')">&times;</span>
-        <h3>Chao Liu</h3>
+  
     
-        <p><strong>Education:</strong></p>
-        <div class="multiline">Master
-</div>
     
-        
+  
+    
+    
+  
+    
+    
+  
+    
+    
+  
+    
+    
+  
+    
+    
+  
+    
+    
+  
 
-        
-    
-        
-    
-        
-    
-        
-      </div>
-    </div>
-    
-    <div id="ll-modal" class="modal">
-      <div class="modal-content">
-        <span class="close" onclick="closeModal('ll-modal')">&times;</span>
-        <h3>Li Liu</h3>
-    
-        <p><strong>Education:</strong></p>
-        <div class="multiline">Postdoc
-</div>
-    
-        
-
-        
-    
-        
-    
-        
-    
-        
-      </div>
-    </div>
-    
-    <div id="ll2-modal" class="modal">
-      <div class="modal-content">
-        <span class="close" onclick="closeModal('ll2-modal')">&times;</span>
-        <h3>Lin Luo</h3>
-    
-        <p><strong>Education:</strong></p>
-        <div class="multiline">Master
-</div>
-    
-        
-
-        
-    
-        
-    
-        
-    
-        
-      </div>
-    </div>
-    
-    <div id="lzh-modal" class="modal">
-      <div class="modal-content">
-        <span class="close" onclick="closeModal('lzh-modal')">&times;</span>
-        <h3>Zhenghao Lu</h3>
-    
-        <p><strong>Education:</strong></p>
-        <div class="multiline">Postdoc
-</div>
-    
-        
-
-        
-    
-        
-    
-        
-    
-        
-      </div>
-    </div>
-    
-    <div id="ll3-modal" class="modal">
-      <div class="modal-content">
-        <span class="close" onclick="closeModal('ll3-modal')">&times;</span>
-        <h3>Lei Lv</h3>
-    
-        <p><strong>Education:</strong></p>
-        <div class="multiline">Postdoc
-</div>
-    
-        
-
-        
-    
-        
-    
-        
-    
-        
-      </div>
-    </div>
-    
-    <div id="nff-modal" class="modal">
-      <div class="modal-content">
-        <span class="close" onclick="closeModal('nff-modal')">&times;</span>
-        <h3>Feifei Na</h3>
-    
-        <p><strong>Education:</strong></p>
-        <div class="multiline">Postdoc
-</div>
-    
-        
-
-        
-    
-        
-    
-        
-    
-        
-      </div>
-    </div>
-    
-    <div id="skd-modal" class="modal">
-      <div class="modal-content">
-        <span class="close" onclick="closeModal('skd-modal')">&times;</span>
-        <h3>Kaidou Shi</h3>
-    
-        <p><strong>Education:</strong></p>
-        <div class="multiline">Master
-</div>
-    
-        
-
-        
-    
-        
-    
-        
-    
-        
-      </div>
-    </div>
-    
-    <div id="xzm-modal" class="modal">
-      <div class="modal-content">
-        <span class="close" onclick="closeModal('xzm-modal')">&times;</span>
-        <h3>Zhengmin Xu</h3>
-    
-        <p><strong>Education:</strong></p>
-        <div class="multiline">PhD
-</div>
-    
-        
-
-        
-    
-        
-    
-        
-    
-        
-      </div>
-    </div>
-    
-    <div id="yy111-modal" class="modal">
-      <div class="modal-content">
-        <span class="close" onclick="closeModal('yy111-modal')">&times;</span>
-        <h3>Yi Yang</h3>
-    
-        <p><strong>Education:</strong></p>
-        <div class="multiline">PhD
-</div>
-    
-        
-
-        
-    
-        
-    
-        
-    
-        
-      </div>
-    </div>
-    
-    <div id="zl2-modal" class="modal">
-      <div class="modal-content">
-        <span class="close" onclick="closeModal('zl2-modal')">&times;</span>
-        <h3>Lei Zhao</h3>
-    
-        <p><strong>Education:</strong></p>
-        <div class="multiline">Master
-</div>
-    
-        
-
-        
-    
-        
-    
-        
-    
-        
-      </div>
-    </div>
-    
-    <div id="cjy-modal" class="modal">
-      <div class="modal-content">
-        <span class="close" onclick="closeModal('cjy-modal')">&times;</span>
-        <h3>Jingyao Chen</h3>
-    
-        <p><strong>Education:</strong></p>
-        <div class="multiline">Postdoc
-</div>
-    
-        
-
-        
-    
-        
-    
-        
-    
-        
-      </div>
-    </div>
-    
-    <div id="cxl-modal" class="modal">
-      <div class="modal-content">
-        <span class="close" onclick="closeModal('cxl-modal')">&times;</span>
-        <h3>Xuelan Chen</h3>
-    
-        <p><strong>Education:</strong></p>
-        <div class="multiline">Postdoc
-</div>
-    
-        
-
-        
-    
-        
-    
-        
-    
-        
-      </div>
-    </div>
-    
-    <div id="lpp-modal" class="modal">
-      <div class="modal-content">
-        <span class="close" onclick="closeModal('lpp-modal')">&times;</span>
-        <h3>Pengpeng Liu</h3>
-    
-        <p><strong>Education:</strong></p>
-        <div class="multiline">Postdoc
-</div>
-    
-        
-
-        
-    
-        
-    
-        
-    
-        
-      </div>
-    </div>
-    
-    <div id="tp-modal" class="modal">
-      <div class="modal-content">
-        <span class="close" onclick="closeModal('tp-modal')">&times;</span>
-        <h3>Ping Tan</h3>
-    
-        <p><strong>Education:</strong></p>
-        <div class="multiline">Postdoc
-</div>
-    
-        
-
-        
-    
-        
-    
-        
-    
-        
-      </div>
-    </div>
-    
-    <div id="pxy-modal" class="modal">
-      <div class="modal-content">
-        <span class="close" onclick="closeModal('pxy-modal')">&times;</span>
-        <h3>Xiangyu Pan</h3>
-    
-        <p><strong>Education:</strong></p>
-        <div class="multiline">PhD
-</div>
-    
-        
-
-        
-    
-        
-    
-        
-    
-        
-      </div>
-    </div>
-    
-    <div id="ql-modal" class="modal">
-      <div class="modal-content">
-        <span class="close" onclick="closeModal('ql-modal')">&times;</span>
-        <h3>Lu Qi</h3>
-    
-        <p><strong>Education:</strong></p>
-        <div class="multiline">PhD
-</div>
-    
-        
-
-        
-    
-        
-    
-        
-    
-        
-      </div>
-    </div>
-    
-    <div id="zl-modal" class="modal">
-      <div class="modal-content">
-        <span class="close" onclick="closeModal('zl-modal')">&times;</span>
-        <h3>Lu Zhang</h3>
-    
-        <p><strong>Education:</strong></p>
-        <div class="multiline">Master
-</div>
-    
-        
-
-        
-    
-        
-    
-        
-    
-        
-      </div>
-    </div>
-    
-    <div id="wyj11-modal" class="modal">
-      <div class="modal-content">
-        <span class="close" onclick="closeModal('wyj11-modal')">&times;</span>
-        <h3>Yingjie Wang</h3>
-    
-        <p><strong>Education:</strong></p>
-        <div class="multiline">PhD
-</div>
-    
-        
-
-        
-    
-        
-    
-        
-    
-        
-      </div>
-    </div>
-    
-    <div id="xj-modal" class="modal">
-      <div class="modal-content">
-        <span class="close" onclick="closeModal('xj-modal')">&times;</span>
-        <h3>Jing Xu</h3>
-    
-        <p><strong>Education:</strong></p>
-        <div class="multiline">PhD
-</div>
-    
-        
-
-        
-    
-        
-    
-        
-    
-        
-      </div>
-    </div>
-    
-    <div id="djj-modal" class="modal">
-      <div class="modal-content">
-        <span class="close" onclick="closeModal('djj-modal')">&times;</span>
-        <h3>Jiajia Du</h3>
-    
-        <p><strong>Education:</strong></p>
-        <div class="multiline">Master
-</div>
-    
-        
-
-        
-    
-        
-    
-        
-    
-        
-      </div>
-    </div>
-    
-
+  <style>
+    .alumni-directory {
+      width: 100%;
+      max-width: 950px;
+      margin: 1.5rem auto 0;
+    }
+    .alumni-section {
+      margin: 2.2rem 0 2.8rem;
+    }
+    .alumni-section-title {
+      font-size: 2rem;
+      font-weight: 600;
+      margin: 0 0 0.85rem;
+      padding-bottom: 0.55rem;
+      text-align: left;
+      border-bottom: 2px solid #dee3e8;
+    }
+    .alumni-list {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      column-gap: 3rem;
+    }
+    .alumni-entry {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 1rem;
+      padding: 0.8rem 0.15rem;
+      border-bottom: 1px solid #e9edf0;
+    }
+    .alumni-name { font-size: 1.6rem; }
+    .alumni-link {
+      appearance: none;
+      border: none;
+      background: transparent;
+      padding: 0;
+      font-family: inherit;
+      font-weight: inherit;
+      color: inherit;
+      text-align: left;
+      cursor: pointer;
+    }
+    .alumni-link:hover { color: #005b99; text-decoration: underline; }
+    .alumni-link:focus-visible { outline: 2px solid #005b99; outline-offset: 3px; }
+    .alumni-year { color: #667085; font-size: 1.4rem; white-space: nowrap; }
+    @media (max-width: 640px) {
+      .alumni-list { grid-template-columns: 1fr; }
+    }
+  </style>
 
 </main>
 
